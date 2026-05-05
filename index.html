@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitrine Promo - Ofertas e Promoções</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Mobile Sidebar Overlay -->
+    <div id="menu-overlay" class="menu-overlay"></div>
+    
+    <!-- Mobile Sidebar -->
+    <aside id="mobile-menu" class="mobile-menu">
+        <div class="mobile-menu-header">
+            <span class="mobile-menu-title">Menu</span>
+            <button id="close-menu" class="close-menu-btn" aria-label="Fechar menu">✕</button>
+        </div>
+        <div class="mobile-menu-content">
+            <a href="#" class="menu-item">Início</a>
+            <div class="menu-categories-title">Categorias</div>
+            <a href="#" class="menu-category">Eletrônicos</a>
+            <a href="#" class="menu-category">Moda</a>
+            <a href="#" class="menu-category">Casa e Decoração</a>
+            <a href="#" class="menu-category">Beleza</a>
+            <a href="#" class="menu-category">Esportes</a>
+            <a href="#" class="menu-category">Acessórios</a>
+        </div>
+    </aside>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="header-content">
+                <!-- Logo & Mobile Menu -->
+                <div class="header-left">
+                    <button id="menu-btn" class="menu-btn" aria-label="Abrir menu">☰</button>
+                    <a href="#" class="logo">
+                        <span class="logo-icon">🛒</span>
+                        <span class="logo-text">PromoShoppe</span>
+                    </a>
+                </div>
+
+                <!-- Search Bar (Desktop) -->
+                <div class="search-bar search-bar-desktop">
+                    <input 
+                        type="text" 
+                        placeholder="Buscar produtos, marcas e muito mais..." 
+                        class="search-input"
+                    />
+                    <button class="search-btn" aria-label="Buscar">🔍</button>
+                </div>
+
+                <!-- Right Navigation -->
+                <div class="header-right">
+                    <a href="#" class="nav-link">Minhas Ofertas</a>
+                    <a href="#" class="nav-link">Sobre</a>
+                </div>
+            </div>
+
+            <!-- Search Bar (Mobile) -->
+            <div class="search-bar search-bar-mobile">
+                <input 
+                    type="text" 
+                    placeholder="Buscar produtos..." 
+                    class="search-input"
+                />
+                <button class="search-btn" aria-label="Buscar">🔍</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Category Navigation -->
+    <nav class="category-nav">
+        <div class="category-container">
+            <span class="category-label">Categorias:</span>
+            <button class="category-btn active-category">Todos</button>
+            <button class="category-btn">Eletrônicos</button>
+            <button class="category-btn">Moda</button>
+            <button class="category-btn">Casa e Decoração</button>
+            <button class="category-btn">Esportes</button>
+            <button class="category-btn">Acessórios</button>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <span class="hero-badge">🔥 Seleção Especial de Afiliado</span>
+                    <h1 class="hero-title">
+                        As Melhores Ofertas <br>
+                        <span class="hero-highlight">Selecionadas para Você</span>
+                    </h1>
+                    <p class="hero-description">
+                        Navegue pela nossa curadoria de produtos com os melhores preços e descontos imbatíveis. Compre com segurança direto nos sites parceiros!
+                    </p>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=800&q=80" alt="Ofertas">
+                    <div class="hero-overlay">
+                        <h3>Descontos de até 70% off</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Copa do Mundo Festival Section -->
+        <section class="copa-section">
+            <div class="copa-container">
+                <div class="copa-content">
+                    <div class="copa-badge">🏆 FESTIVAL COPA DO MUNDO 2026</div>
+                    <h2 class="copa-title">Celebre a Seleção Brasileira</h2>
+                    <p class="copa-description">
+                        Confira nossa seleção especial de produtos com temática Brasil para acompanhar a Copa do Mundo! 
+                        Camisetas, acessórios e tudo mais para você se preparar.
+                    </p>
+                    <button class="copa-btn" id="copa-filter-btn">Ver Coleção Copa 🇧🇷</button>
+                </div>
+                <div class="copa-image">
+                    <div class="copa-overlay">
+                        <span class="copa-emoji">⚽</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section class="products-section">
+            <div class="products-container">
+                <div class="products-header">
+                    <h2 class="products-title">
+                        <span class="products-title-icon">🏷️</span>
+                        Recomendados para Você
+                    </h2>
+                    <button class="view-all-btn">
+                        Ver tudo <span class="chevron">→</span>
+                    </button>
+                </div>
+
+                <!-- Products Grid -->
+                <div class="products-grid" id="products-grid">
+                    <!-- Products will be inserted here by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4 class="footer-title">
+                        <span class="footer-icon">🛒</span>
+                        PromoShoppe
+                    </h4>
+                    <p class="footer-text">
+                        A sua vitrine de ofertas diárias. Nós garimpamos os melhores produtos com os maiores descontos das principais lojas para você.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Acesso Rápido</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Início</a></li>
+                        <li><a href="#">Ofertas Relâmpago</a></li>
+                        <li><a href="#">Cupons</a></li>
+                        <li><a href="#">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-title">Aviso Legal</h4>
+                    <p class="footer-text footer-legal">
+                        Este site atua como um parceiro afiliado. Quando você clica em um de nossos links e faz uma compra, podemos receber uma comissão sem nenhum custo extra para você. Isso ajuda a manter o site no ar!
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p id="footer-year"></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
